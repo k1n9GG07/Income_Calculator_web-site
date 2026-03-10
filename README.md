@@ -1,3 +1,7 @@
+# link to site 
+
+[Preview](https://k1n9gg07.github.io/Income_Calculator_web-site/)
+
 # Income_calculator_web-site
 
 This template should help get you started developing with Vue 3 in Vite.
