@@ -1,0 +1,94 @@
+/* color palette from <https://github.com/vuejs/theme> */
+:root {
+  --vt-c-white: #ffffff;
+  --vt-c-white-soft: #f8f8f8;
+  --vt-c-white-mute: #f2f2f2;
+
+  --vt-c-black: #181818;
+  --vt-c-black-soft: #222222;
+  --vt-c-black-mute: #282828;
+
+  --vt-c-indigo: #2c3e50;
+
+  --vt-c-divider-light-1: rgba(60, 60, 60, 0.29);
+  --vt-c-divider-light-2: rgba(60, 60, 60, 0.12);
+  --vt-c-divider-dark-1: rgba(84, 84, 84, 0.65);
+  --vt-c-divider-dark-2: rgba(84, 84, 84, 0.48);
+
+  --vt-c-text-light-1: var(--vt-c-indigo);
+  --vt-c-text-light-2: rgba(60, 60, 60, 0.66);
+  --vt-c-text-dark-1: var(--vt-c-white);
+  --vt-c-text-dark-2: rgba(235, 235, 235, 0.64);
+}
+
+/* semantic color variables for this project */
+:root {
+  --color-background: var(--vt-c-white);
+  --color-background-soft: var(--vt-c-white-soft);
+  --color-background-mute: var(--vt-c-white-mute);
+
+  --color-border: var(--vt-c-divider-light-2);
+  --color-border-hover: var(--vt-c-divider-light-1);
+
+  --color-heading: var(--vt-c-text-light-1);
+  --color-text: var(--vt-c-text-light-1);
+
+  --section-gap: 160px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: var(--vt-c-black);
+    --color-background-soft: var(--vt-c-black-soft);
+    --color-background-mute: var(--vt-c-black-mute);
+
+    --color-border: var(--vt-c-divider-dark-2);
+    --color-border-hover: var(--vt-c-divider-dark-1);
+
+    --color-heading: var(--vt-c-text-dark-1);
+    --color-text: var(--vt-c-text-dark-2);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background:
+    radial-gradient(1200px 800px at 20% 15%, rgba(36, 120, 72, 0.35), transparent 60%),
+    radial-gradient(900px 700px at 80% 20%, rgba(18, 66, 46, 0.45), transparent 55%),
+    radial-gradient(1000px 900px at 50% 85%, rgba(12, 40, 28, 0.65), transparent 55%),
+    linear-gradient(180deg, rgba(10, 18, 14, 0.92), rgba(10, 18, 14, 0.92)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%230b1410'/%3E%3Cstop offset='1' stop-color='%23060d0a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='800' fill='url(%23g)'/%3E%3Cg fill='%230b2b1d' opacity='0.55'%3E%3Cpath d='M0 640 C120 620 180 600 260 560 C340 520 420 520 520 560 C620 600 720 620 820 610 C920 600 1020 560 1200 545 L1200 800 L0 800 Z'/%3E%3C/g%3E%3Cg fill='%230a3a25' opacity='0.55'%3E%3Cpath d='M0 700 C140 680 250 650 330 610 C420 565 520 560 630 595 C750 635 860 650 980 635 C1090 622 1150 600 1200 585 L1200 800 L0 800 Z'/%3E%3C/g%3E%3Cg fill='%23112f22' opacity='0.55'%3E%3Cpath d='M95 690 l22 -90 l22 90 Z'/%3E%3Cpath d='M145 700 l28 -120 l28 120 Z'/%3E%3Cpath d='M215 700 l24 -105 l24 105 Z'/%3E%3Cpath d='M290 705 l28 -125 l28 125 Z'/%3E%3Cpath d='M370 705 l24 -110 l24 110 Z'/%3E%3Cpath d='M460 705 l30 -135 l30 135 Z'/%3E%3Cpath d='M560 705 l26 -115 l26 115 Z'/%3E%3Cpath d='M650 705 l30 -140 l30 140 Z'/%3E%3Cpath d='M760 705 l26 -120 l26 120 Z'/%3E%3Cpath d='M850 705 l32 -150 l32 150 Z'/%3E%3Cpath d='M970 705 l28 -130 l28 130 Z'/%3E%3Cpath d='M1060 705 l24 -110 l24 110 Z'/%3E%3Cpath d='M1125 710 l30 -140 l30 140 Z'/%3E%3C/g%3E%3Cg opacity='0.25'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='1200' height='800' filter='url(%23n)'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed, fixed, fixed, fixed, fixed;
+  background-size: cover, cover, cover, cover, cover;
+  background-position: center, center, center, center, center bottom;
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.6;
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    'Fira Sans',
+    'Droid Sans',
+    'Helvetica Neue',
+    sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
